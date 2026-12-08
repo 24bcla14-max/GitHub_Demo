@@ -1,3 +1,5 @@
+print("This is my second version.")
+print("I am learning how to track changes using Git.")
 name = input("Enter your name:")
 
 print("Welcome to Git and GitHub,", name)
